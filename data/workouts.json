@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1763645091716",
+    "name": "Cardio Matutino",
+    "date": "2025-11-20",
+    "duration": 50,
+    "description": "Running y ejercicios cardiovasculares"
+  },
+  {
+    "id": "1763645131917",
+    "name": "Entrenamiento de Fuerza",
+    "date": "2025-11-20",
+    "duration": 60,
+    "description": ""
+  },
+  {
+    "id": "1763988174884",
+    "name": "CrossFit",
+    "date": "2025-11-17",
+    "duration": 50,
+    "description": ""
+  },
+  {
+    "id": "1763988207964",
+    "name": "Futbol americano",
+    "date": "2025-11-19",
+    "duration": 120,
+    "description": ""
+  },
+  {
+    "id": "1763988231844",
+    "name": "CrossFit",
+    "date": "2025-11-18",
+    "duration": 30,
+    "description": ""
+  },
+  {
+    "id": "1763988253381",
+    "name": "Futbol americano",
+    "date": "2025-11-22",
+    "duration": 120,
+    "description": ""
+  },
+  {
+    "id": "1763989967791",
+    "name": "React Test",
+    "date": "2025-11-24",
+    "duration": 45,
+    "description": ""
+  },
+  {
+    "id": "1764158822727",
+    "name": "run",
+    "date": "2025-11-26",
+    "duration": 30,
+    "description": ""
+  },
+  {
+    "id": "1764240602698",
+    "name": "Entrenamiento de Fuerza",
+    "date": "2025-11-26",
+    "duration": 58,
+    "description": ""
+  }
+]
